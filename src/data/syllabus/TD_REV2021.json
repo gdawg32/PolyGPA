@@ -1,0 +1,319 @@
+{
+  "program_name": "Tool & Die Engineering",
+  "program_code": "TD",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1002",
+        "course_name": "Mathematics I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1003",
+        "course_name": "Applied Physics I",
+        "credits": 3.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1004",
+        "course_name": "Applied Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1005",
+        "course_name": "Engineering Graphics",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1007",
+        "course_name": "Applied Chemistry Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1008",
+        "course_name": "Introduction to IT systems Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Science",
+        "course_code": "2002",
+        "course_name": "Mathematics II",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2003",
+        "course_name": "Applied Physics II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2021",
+        "course_name": "Engineering Mechanics",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2111",
+        "course_name": "Production Engineering I",
+        "credits": 3.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2006",
+        "course_name": "Applied Physics Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2029",
+        "course_name": "Engineering Mechanics Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2028",
+        "course_name": "Basic CAD Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2009",
+        "course_name": "Engineering Workshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3021",
+        "course_name": "Strength of Materials",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3022",
+        "course_name": "Material Science and Metrology",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3111",
+        "course_name": "Moulds and Dies Technology",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3112",
+        "course_name": "Production Engineering II",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3113",
+        "course_name": "Tool Engineering Drawing",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3116",
+        "course_name": "Tool Engineering Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3117",
+        "course_name": "Engineering Metrology Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3118",
+        "course_name": "Conventional Machine Tools Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3119",
+        "course_name": "3D Modelling Lab",
+        "credits": 0.0
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4111",
+        "course_name": "Fluid Mechanics and Heat Transfer",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4112",
+        "course_name": "Press Tool Technology",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4113",
+        "course_name": "Advanced Mould making",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4024",
+        "course_name": "Industrial Engineering",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4117",
+        "course_name": "Computer aided Moulds and Dies Drawing",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4118",
+        "course_name": "Moulds and Dies - Heat Treatment Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4119",
+        "course_name": "Material Testing and Metallography Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4009",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Common Courses",
+        "course_code": "5001",
+        "course_name": "Industrial Management and Safety",
+        "credits": 0.0
+      },
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5023A",
+        "course_name": "Modern Production Process",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5111",
+        "course_name": "Tool Design",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5117",
+        "course_name": "Computer Aided Press Tool Drawing",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5118",
+        "course_name": "Press Tool Lab",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5023B",
+            "course_name": "Material Handling",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5112A",
+            "course_name": "Jigs, Fixtures and Gauges",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5112B",
+            "course_name": "Robotics and Automation",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5119",
+            "course_name": "Advanced Machine Tools & Process Planning Lab",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [],
+      "internship_pathway": []
+    }
+  }
+}

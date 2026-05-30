@@ -1,0 +1,474 @@
+{
+  "program_name": "Computer Science & Engineering",
+  "program_code": "CS",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1002",
+        "course_name": "Mathematics I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1003",
+        "course_name": "Applied Physics I",
+        "credits": 3.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1004",
+        "course_name": "Applied Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1005",
+        "course_name": "Engineering Graphics",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1007",
+        "course_name": "Applied Chemistry Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1008",
+        "course_name": "Introduction to IT systems Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Science",
+        "course_code": "2002",
+        "course_name": "Mathematics II",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2003",
+        "course_name": "Applied Physics II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2031",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2131",
+        "course_name": "Problem Solving and Programming",
+        "credits": 3.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2006",
+        "course_name": "Applied Physics Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2039",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2139",
+        "course_name": "Problem Solving and Programming Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2009",
+        "course_name": "Engineering Workshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3131",
+        "course_name": "Computer Organisation",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3132",
+        "course_name": "Programming in C",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3133",
+        "course_name": "Database Management Systems",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3134",
+        "course_name": "Digital Computer Fundamentals",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3135",
+        "course_name": "Programming in C Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3136",
+        "course_name": "Database Management System lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3137",
+        "course_name": "Digital Computer Fundamentals Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3138",
+        "course_name": "Web Technology lab",
+        "credits": 2.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3139",
+        "course_name": "Computer System Hardware Lab",
+        "credits": 0.0
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4131",
+        "course_name": "Object Oriented Programming",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4132",
+        "course_name": "Computer Communication and Networks",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4133",
+        "course_name": "Data Structures",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4136",
+        "course_name": "Object Oriented Programming Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4137",
+        "course_name": "Web Programming Lab",
+        "credits": 2.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4138",
+        "course_name": "Data Structures Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4139",
+        "course_name": "Application Development Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4006",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Common Courses",
+        "course_code": "5002",
+        "course_name": "Project Management and Software Engineering",
+        "credits": 0.0
+      },
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5132",
+        "course_name": "Operating System",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5138",
+        "course_name": "System Administration Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5401",
+        "course_name": "Artificial Intelligence",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5408",
+        "course_name": "Artificial Intelligence Lab",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5133A",
+            "course_name": "Virtualisation Technology and Cloud Computing",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5133B",
+            "course_name": "Ethical Hacking",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5402A",
+            "course_name": "Embedded Systems and Realtime Operating Systems",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5139A",
+            "course_name": "Virtualisation Technology and cloud computing Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5139B",
+            "course_name": "Ethical Hacking Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5409A",
+            "course_name": "Embedded Systems and Realtime Operating Systems Lab",
+            "credits": 1.0
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6407",
+          "course_name": "Computer Network Engineering Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6408",
+          "course_name": "Mobile Application Development Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6131B",
+              "course_name": "Server Administration",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6131C",
+              "course_name": "Software Testing",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6131D",
+              "course_name": "Introduction to 5G",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6401A",
+              "course_name": "Machine Learning",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6132A",
+              "course_name": "Introduction to IoT",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6132B",
+              "course_name": "Fundamentals of Web Technology",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6132C",
+              "course_name": "Multimedia",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6132D",
+              "course_name": "Cloud Computing",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6139B",
+              "course_name": "Server Administration Lab",
+              "credits": 1.5
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6139C",
+              "course_name": "Software Testing Lab",
+              "credits": 1.5
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6409A",
+              "course_name": "Machine Learning Lab",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6407",
+          "course_name": "Computer Network Engineering Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6408",
+          "course_name": "Mobile Application Development Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}

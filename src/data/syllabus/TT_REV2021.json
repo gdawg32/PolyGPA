@@ -1,0 +1,438 @@
+{
+  "program_name": "Textile Technology",
+  "program_code": "TT",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1002",
+        "course_name": "Mathematics I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1003",
+        "course_name": "Applied Physics I",
+        "credits": 3.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1004",
+        "course_name": "Applied Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1005",
+        "course_name": "Engineering Graphics",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1007",
+        "course_name": "Applied Chemistry Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1008",
+        "course_name": "Introduction to IT systems Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Science",
+        "course_code": "2002",
+        "course_name": "Mathematics II",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2003",
+        "course_name": "Applied Physics II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2031",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2061",
+        "course_name": "Textile Fibres",
+        "credits": 3.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2006",
+        "course_name": "Applied Physics Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2039",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2069",
+        "course_name": "Basic Textile Mechanics Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2009",
+        "course_name": "Engineering Workshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3061",
+        "course_name": "Fabric Manufacture I",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3062",
+        "course_name": "Textile Wet Processing",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3063",
+        "course_name": "Yarn Manufacture I",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3064",
+        "course_name": "Design & Structure of Fabrics",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3065",
+        "course_name": "Yarn Manufacture I Practical",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3066",
+        "course_name": "Fabric Manufacture I Practical",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3067",
+        "course_name": "Textile Wet Processing I Practical",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3068",
+        "course_name": "Garment Technology Lab I",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3069",
+        "course_name": "Woven Design Lab",
+        "credits": 0.0
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4061",
+        "course_name": "Yarn Manufacture II",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4062",
+        "course_name": "Fabric Manufacture II",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4063",
+        "course_name": "Textile Colouration and Finishing",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4064",
+        "course_name": "Man made Fibres and knitting",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4067",
+        "course_name": "Yarn Manufacture II Practical",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4068",
+        "course_name": "Fabric Manufacture II Practical",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4069",
+        "course_name": "Garment Technology Lab II",
+        "credits": 1.5
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4009",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Common Courses",
+        "course_code": "5001",
+        "course_name": "Industrial Management and Safety",
+        "credits": 0.0
+      },
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5061",
+        "course_name": "Textile Testing",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5062",
+        "course_name": "Fashion Design and Apparel Manufacture",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5067",
+        "course_name": "Textile Testing I Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5068",
+        "course_name": "Textile Colouration and Finishing Lab",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5063A",
+            "course_name": "Non wovens & Technical Textiles",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5063B",
+            "course_name": "Textile Machine Maintenance",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5063C",
+            "course_name": "Long Staple Spinning Technology",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5069A",
+            "course_name": "Garment Technology Lab III",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5069B",
+            "course_name": "Garment CAD Lab",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6067",
+          "course_name": "Fashion Design & Apparel Manufacture Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6068",
+          "course_name": "Textile Testing II Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6061A",
+              "course_name": "Textile Marketing & Merchandising",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6061B",
+              "course_name": "Statistical Quality Control in Textile Testing",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6061C",
+              "course_name": "Textile Mill Management",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6062A",
+              "course_name": "Total Quality Management",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6062B",
+              "course_name": "High Performance Fibres",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6069",
+              "course_name": "Fabric Manufacture III Practical",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6067",
+          "course_name": "Fashion Design & Apparel Manufacture Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6068",
+          "course_name": "Textile Testing II Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}

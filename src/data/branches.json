@@ -1,0 +1,174 @@
+[
+  {
+    "branch_code": "AI",
+    "branch_name": "Artificial Intelligence"
+  },
+  {
+    "branch_code": "AM",
+    "branch_name": "Artificial Intelligence & Machine Learning"
+  },
+  {
+    "branch_code": "AR",
+    "branch_name": "Architecture"
+  },
+  {
+    "branch_code": "RA",
+    "branch_name": "Automation and Robotics"
+  },
+  {
+    "branch_code": "AU",
+    "branch_name": "Automobile Engineering"
+  },
+  {
+    "branch_code": "BM",
+    "branch_name": "Biomedical Engineering"
+  },
+  {
+    "branch_code": "CH",
+    "branch_name": "Chemical Engineering"
+  },
+  {
+    "branch_code": "CV",
+    "branch_name": "Civil & Environmental Engineering"
+  },
+  {
+    "branch_code": "CE",
+    "branch_name": "Civil Engineering"
+  },
+  {
+    "branch_code": "CL",
+    "branch_name": "Civil Engineering & Planning"
+  },
+  {
+    "branch_code": "CA",
+    "branch_name": "Civil (Public Health and Environment) Engineering"
+  },
+  {
+    "branch_code": "CR",
+    "branch_name": "Civil & Rural Engineering"
+  },
+  {
+    "branch_code": "CC",
+    "branch_name": "Cloud Computing and Big Data"
+  },
+  {
+    "branch_code": "CP",
+    "branch_name": "Commercial Practice"
+  },
+  {
+    "branch_code": "CN",
+    "branch_name": "Communication & Computer Networking"
+  },
+  {
+    "branch_code": "CB",
+    "branch_name": "Computer Application & Business Management"
+  },
+  {
+    "branch_code": "CM",
+    "branch_name": "Computer Hardware Engineering"
+  },
+  {
+    "branch_code": "CT",
+    "branch_name": "Computer Engineering"
+  },
+  {
+    "branch_code": "CS",
+    "branch_name": "Computer Science & Engineering"
+  },
+  {
+    "branch_code": "CF",
+    "branch_name": "Cyber Forensics and Information Security"
+  },
+  {
+    "branch_code": "EE",
+    "branch_name": "Electrical & Electronics Engineering"
+  },
+  {
+    "branch_code": "EG",
+    "branch_name": "Electrical Engineering"
+  },
+  {
+    "branch_code": "EV",
+    "branch_name": "Electrical Engineering & Electric Vehicles Technology"
+  },
+  {
+    "branch_code": "EC",
+    "branch_name": "Electronics and Communication"
+  },
+  {
+    "branch_code": "ET",
+    "branch_name": "Electronics and Computer Engineering"
+  },
+  {
+    "branch_code": "EL",
+    "branch_name": "Electronics Engineering"
+  },
+  {
+    "branch_code": "FS",
+    "branch_name": "Fire Technology and Safety"
+  },
+  {
+    "branch_code": "FT",
+    "branch_name": "Food Processing Technology"
+  },
+  {
+    "branch_code": "HM",
+    "branch_name": "Hotel Management and Catering Technology"
+  },
+  {
+    "branch_code": "IC",
+    "branch_name": "Integrated Circuit Design & Fabrication"
+  },
+  {
+    "branch_code": "IF",
+    "branch_name": "Information Technology"
+  },
+  {
+    "branch_code": "IE",
+    "branch_name": "Instrumentation Engineering"
+  },
+  {
+    "branch_code": "MC",
+    "branch_name": "Mechatronics"
+  },
+  {
+    "branch_code": "ME",
+    "branch_name": "Mechanical Engineering"
+  },
+  {
+    "branch_code": "MT",
+    "branch_name": "Manufacturing Technology"
+  },
+  {
+    "branch_code": "MI",
+    "branch_name": "Micro Electronics"
+  },
+  {
+    "branch_code": "PL",
+    "branch_name": "Polymer Technology"
+  },
+  {
+    "branch_code": "PT",
+    "branch_name": "Printing Technology"
+  },
+  {
+    "branch_code": "RE",
+    "branch_name": "Renewable Energy"
+  },
+  {
+    "branch_code": "RP",
+    "branch_name": "Robotic Process Automation"
+  },
+  {
+    "branch_code": "TD",
+    "branch_name": "Tool & Die Engineering"
+  },
+  {
+    "branch_code": "TT",
+    "branch_name": "Textile Technology"
+  },
+  {
+    "branch_code": "WP",
+    "branch_name": "Wood and Paper Technology"
+  }
+]

@@ -1,0 +1,456 @@
+{
+  "program_name": "Mechatronics",
+  "program_code": "MC",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1002",
+        "course_name": "Mathematics I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1003",
+        "course_name": "Applied Physics I",
+        "credits": 3.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1004",
+        "course_name": "Applied Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1005",
+        "course_name": "Engineering Graphics",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1007",
+        "course_name": "Applied Chemistry Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1008",
+        "course_name": "Introduction to IT systems Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Science",
+        "course_code": "2002",
+        "course_name": "Mathematics II",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2003",
+        "course_name": "Applied Physics II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2031",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2022",
+        "course_name": "Manufacturing Technology",
+        "credits": 3.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2006",
+        "course_name": "Applied Physics Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2039",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2049",
+        "course_name": "Electronics Tinkering Workshop",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2009",
+        "course_name": "Engineering Workshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3031",
+        "course_name": "Analog & Digital Circuits",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3045",
+        "course_name": "Fundamentals of C Programming",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3048",
+        "course_name": "Digital Electronics Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3049",
+        "course_name": "Fundamentals of C Programming Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3082",
+        "course_name": "Sensors and Transducers",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3086",
+        "course_name": "Sensors and Transducers Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3332",
+        "course_name": "Mechanics of Materials",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3336",
+        "course_name": "Mechanics of Materials Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3431",
+        "course_name": "Engineering Materials and Metrology",
+        "credits": 4.0
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4331",
+        "course_name": "Mechanics of Robotics",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4701",
+        "course_name": "Mechanical Engineering",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4041",
+        "course_name": "Microcontroller and Applications",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4046",
+        "course_name": "Microcontroller and Applications Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4709",
+        "course_name": "Mechanical Engineering Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4338",
+        "course_name": "Mechanics of of Robotics Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4339",
+        "course_name": "Industry 4.0",
+        "credits": 0.0
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4009",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Common Courses",
+        "course_code": "5001",
+        "course_name": "Industrial Management and Safety",
+        "credits": 0.0
+      },
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5431",
+        "course_name": "Computer Integrated Design and Manufacturing",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5432",
+        "course_name": "Automation and Control",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5438",
+        "course_name": "Computer Integrated Design and Manufacturing Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5439",
+        "course_name": "Automation and Control Lab",
+        "credits": 2.0
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5023A",
+            "course_name": "Modern Production Process",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5041",
+            "course_name": "Embedded Systems",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5333A",
+            "course_name": "Industrial Robotics",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5047",
+            "course_name": "Embedded Systems Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5339A",
+            "course_name": "Industrial Robotics Lab",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6027",
+          "course_name": "Production Software Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6439",
+          "course_name": "Simulation Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6081C",
+              "course_name": "Aircraft Instruments",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6131A",
+              "course_name": "Internet of Things",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6301C",
+              "course_name": "Artificial Intelligence",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6022B",
+              "course_name": "Operation Research",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6022C",
+              "course_name": "Renewable Energy Technologies",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6022D",
+              "course_name": "Product Design",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6431A",
+              "course_name": "Introduction To Mechatronics",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6139A",
+              "course_name": "Internet of Things Lab",
+              "credits": 1.5
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6309C",
+              "course_name": "Artificial Intelligence Lab",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6027",
+          "course_name": "Production Software Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6439",
+          "course_name": "Simulation Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}

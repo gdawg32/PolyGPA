@@ -1,0 +1,462 @@
+{
+  "program_name": "Hotel Management and Catering Technology",
+  "program_code": "HM",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "1471",
+        "course_name": "Food and Beverage Service I",
+        "credits": 4.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "1472",
+        "course_name": "Fundamentals of Business (HM)",
+        "credits": 3.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "1473",
+        "course_name": "House Keeping Management I",
+        "credits": 4.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "1474",
+        "course_name": "Food Production I",
+        "credits": 0.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "1477",
+        "course_name": "Food Production Practical I",
+        "credits": 2.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "1478",
+        "course_name": "Food and Beverage Service Practical I",
+        "credits": 1.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "1479",
+        "course_name": "House Keeping Management Practical I",
+        "credits": 1.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Technology Courses",
+        "course_code": "2471",
+        "course_name": "Fundamentals of Computer",
+        "credits": 3.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "2472",
+        "course_name": "Food and Beverage Service II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "2473",
+        "course_name": "Financial Accounting",
+        "credits": 3.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "2474",
+        "course_name": "Front O\ufb03ce Operations I",
+        "credits": 3.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "2475",
+        "course_name": "Food Production II",
+        "credits": 3.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "2477",
+        "course_name": "Computerised Accounting",
+        "credits": 0.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "2478",
+        "course_name": "Front O\ufb03ce Operations Practical I",
+        "credits": 1.5
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "2479",
+        "course_name": "Food and Beverage Service Practical II",
+        "credits": 1.0
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "3471",
+        "course_name": "Applications of Computer and Cyber Law",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3472",
+        "course_name": "Principles of Nutrition",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3473",
+        "course_name": "Food Production III",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3474",
+        "course_name": "Food and Beverage Service III",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3475",
+        "course_name": "Hotel Law",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3476",
+        "course_name": "Food Production Practical III",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3477",
+        "course_name": "Food and Beverage Service Practical III",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3478",
+        "course_name": "Applications of Computer Practical",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3479",
+        "course_name": "Food Production Practical II",
+        "credits": 1.0
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4479",
+        "course_name": "Accomodation Operation and Management Practicals",
+        "credits": 1.5
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "4471",
+        "course_name": "Bakery and Confectionery",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4472",
+        "course_name": "Food Production IV",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4473",
+        "course_name": "Food and Beverage Service IV",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4474",
+        "course_name": "Accomodation Operation and Management",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4477",
+        "course_name": "Food Production Practical IV",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4478",
+        "course_name": "Food and Beverage Service Practical IV",
+        "credits": 1.5
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4009",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5471",
+        "course_name": "Food and Beverage Management",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5472",
+        "course_name": "Facility Planning",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5473",
+        "course_name": "Financial Management",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5477",
+        "course_name": "Bakery and Confectionery Practical",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5478",
+        "course_name": "Industrial Catering Practical",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5474A",
+            "course_name": "Interior Design",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5474B",
+            "course_name": "Customer Relationship Management",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5474C",
+            "course_name": "Human Resource Management",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5479A",
+            "course_name": "Interior Design Practical",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5479B",
+            "course_name": "Customer Relationship Management Practical",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5479C",
+            "course_name": "Human Resource Management Practical",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6477",
+          "course_name": "Hotel Management Software Practical",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6478",
+          "course_name": "Advanced Excel Practical",
+          "credits": 1.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6471A",
+              "course_name": "Hosptitality Management",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6471B",
+              "course_name": "Tourism and Travel Management",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6471C",
+              "course_name": "Priciples of Food Microbiology",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6032B",
+              "course_name": "Energy Conservation & Management",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6143A",
+              "course_name": "Economic Policies in India",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6143B",
+              "course_name": "Project Planning and Development",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6252A",
+              "course_name": "Fundamentals of Marketing Management",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6479",
+              "course_name": "Tourism Planning Practical",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6477",
+          "course_name": "Hotel Management Software Practical",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6478",
+          "course_name": "Advanced Excel Practical",
+          "credits": 1.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}

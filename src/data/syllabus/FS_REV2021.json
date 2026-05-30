@@ -1,0 +1,450 @@
+{
+  "program_name": "Fire Technology and Safety",
+  "program_code": "FS",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1002",
+        "course_name": "Mathematics I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1003",
+        "course_name": "Applied Physics I",
+        "credits": 3.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1004",
+        "course_name": "Applied Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1005",
+        "course_name": "Engineering Graphics",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1007",
+        "course_name": "Applied Chemistry Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1008",
+        "course_name": "Introduction to IT systems Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Science",
+        "course_code": "2002",
+        "course_name": "Mathematics II",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2003",
+        "course_name": "Applied Physics II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2021",
+        "course_name": "Engineering Mechanics",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2461",
+        "course_name": "Principles of Safety Management",
+        "credits": 3.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2006",
+        "course_name": "Applied Physics Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2029",
+        "course_name": "Engineering Mechanics Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2469",
+        "course_name": "Computer Applications in Fire Technology And Safety",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2009",
+        "course_name": "Engineering Workshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3461",
+        "course_name": "Industrial Safety Engineering",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3462",
+        "course_name": "Fire Engineering",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3463",
+        "course_name": "Occupational Health & Safety",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3464",
+        "course_name": "Electrical Safety",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3465",
+        "course_name": "Basic First Aid",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3466",
+        "course_name": "First Aid Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3467",
+        "course_name": "Mechanical Workshop III",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3468",
+        "course_name": "Advanced CADD Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3469",
+        "course_name": "Electrical Safety Engineering Lab",
+        "credits": 1.5
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4461",
+        "course_name": "Strength of Materials (FS)",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4462",
+        "course_name": "Environmental Safety",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4463",
+        "course_name": "Hazard Identification And Risk Management",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4464",
+        "course_name": "Safety In Engineering Industries",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4467",
+        "course_name": "Fire Safety and Fighting lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4468",
+        "course_name": "Fluid Mechanics Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4469",
+        "course_name": "Strength of Materials Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4006",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Common Courses",
+        "course_code": "5001",
+        "course_name": "Industrial Management and Safety",
+        "credits": 0.0
+      },
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5461",
+        "course_name": "Safety In Process Industries And Powder Handling",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5462",
+        "course_name": "Safety In Oil And Gas Industries",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5467",
+        "course_name": "Safety Infrastructure & Planning Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5468",
+        "course_name": "Personal Protective Equipment Lab",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5463A",
+            "course_name": "Safety In Construction And Textile Industry",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5463B",
+            "course_name": "Safety In Material Handling",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5463C",
+            "course_name": "Transport And Mine Safety",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5469",
+            "course_name": "Fire Safety Training",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6467",
+          "course_name": "Computer Aided Risk Analysis Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6468",
+          "course_name": "Chemical Safety Analysis Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6461A",
+              "course_name": "Regulations For Safety Health And Environment",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6461B",
+              "course_name": "Explosion Theory And Control",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6461C",
+              "course_name": "Advanced Safety Mmanagement",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6461D",
+              "course_name": "Advanced Fire Control Ttechnology",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6462A",
+              "course_name": "Safety Management",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6462B",
+              "course_name": "Basic Fire Control Technology",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6462C",
+              "course_name": "Transportation Safety",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6462D",
+              "course_name": "Basic Safety in material handling",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6469",
+              "course_name": "Safety Engineering Lab",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6467",
+          "course_name": "Computer Aided Risk Analysis Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6468",
+          "course_name": "Chemical Safety Analysis Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}

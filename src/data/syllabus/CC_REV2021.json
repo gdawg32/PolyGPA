@@ -1,0 +1,474 @@
+{
+  "program_name": "Cloud Computing and Big Data",
+  "program_code": "CC",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1002",
+        "course_name": "Mathematics I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1003",
+        "course_name": "Applied Physics I",
+        "credits": 3.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1004",
+        "course_name": "Applied Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1005",
+        "course_name": "Engineering Graphics",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1007",
+        "course_name": "Applied Chemistry Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1008",
+        "course_name": "Introduction to IT systems Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Science",
+        "course_code": "2002",
+        "course_name": "Mathematics II",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2003",
+        "course_name": "Applied Physics II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2031",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2131",
+        "course_name": "Problem Solving and Programming",
+        "credits": 3.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2006",
+        "course_name": "Applied Physics Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2039",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2139",
+        "course_name": "Problem Solving and Programming Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2009",
+        "course_name": "Engineering Workshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3271",
+        "course_name": "Operating System",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3272",
+        "course_name": "Database System Concepts",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3273",
+        "course_name": "Introduction to Cloud Computing",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3274",
+        "course_name": "Digital Computer Architecture",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3275",
+        "course_name": "Database Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3276",
+        "course_name": "Cloud Computing Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3277",
+        "course_name": "Digital Computer Architecture Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3278",
+        "course_name": "Linux System Administration Lab",
+        "credits": 2.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3279",
+        "course_name": "Programming in Python Lab",
+        "credits": 0.0
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4271",
+        "course_name": "Big Data Concepts",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4132",
+        "course_name": "Computer Communication and Networks",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4272",
+        "course_name": "Data Structures and Algorithms",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4279",
+        "course_name": "Advanced Operting System",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4276",
+        "course_name": "Network and Operating System Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4277",
+        "course_name": "Web Application Development Lab",
+        "credits": 2.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4278",
+        "course_name": "Data Structures and Algorithms Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4006",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Common Courses",
+        "course_code": "5002",
+        "course_name": "Project Management and Software Engineering",
+        "credits": 0.0
+      },
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5271",
+        "course_name": "Advanced Cloud Computing",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5272",
+        "course_name": "Machine Learning",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5277",
+        "course_name": "Machine Learning LAB",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5278",
+        "course_name": "Big Data Lab",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5273A",
+            "course_name": "Introduction to Microservices",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5273B",
+            "course_name": "Advanced Data structure",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5273C",
+            "course_name": "Data Mining Practices",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5279A",
+            "course_name": "Introduction to Microservices Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5279B",
+            "course_name": "Advanced Data Structures Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5279C",
+            "course_name": "Data Mining Practices Lab",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6277",
+          "course_name": "Image Processing Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6278",
+          "course_name": "Advanced Cloud Computing Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6131D",
+              "course_name": "Introduction to 5G",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6271A",
+              "course_name": "Block Chain",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6271B",
+              "course_name": "Artificial Neural Networks",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6271C",
+              "course_name": "Cloud Security",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6272A",
+              "course_name": "Fundamentals of Cloud Computing",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6272B",
+              "course_name": "Introduction to Machine Learning",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6272C",
+              "course_name": "Bigdata Analytics",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6272D",
+              "course_name": "Data Security",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6279A",
+              "course_name": "Block Chain Lab",
+              "credits": 1.5
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6279B",
+              "course_name": "Artificial Neural Network Lab",
+              "credits": 1.5
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6279C",
+              "course_name": "Cloud Security Lab",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6277",
+          "course_name": "Image Processing Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6278",
+          "course_name": "Advanced Cloud Computing Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}

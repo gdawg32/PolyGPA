@@ -1,0 +1,444 @@
+{
+  "program_name": "Food Processing Technology",
+  "program_code": "FT",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1002",
+        "course_name": "Mathematics I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1003",
+        "course_name": "Applied Physics I",
+        "credits": 3.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1004",
+        "course_name": "Applied Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1005",
+        "course_name": "Engineering Graphics",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1007",
+        "course_name": "Applied Chemistry Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1008",
+        "course_name": "Introduction to IT systems Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Science",
+        "course_code": "2002",
+        "course_name": "Mathematics II",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2003",
+        "course_name": "Applied Physics II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2421",
+        "course_name": "Fundamentals of Food Processing Technology",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2072",
+        "course_name": "Engineering Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2006",
+        "course_name": "Applied Physics Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2429",
+        "course_name": "Fundamentals of Food Processing Technology lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2079",
+        "course_name": "Engineering Chemistry Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2009",
+        "course_name": "Engineering Workshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3421",
+        "course_name": "Food Processing Technology",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3422",
+        "course_name": "Elements of Food Engineering",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3423",
+        "course_name": "Food Analysis",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3424",
+        "course_name": "Food Microbiology-I",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3425",
+        "course_name": "Food Safety, Quality & Hygiene",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3426",
+        "course_name": "Food Processing Technology Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3427",
+        "course_name": "Elements of Food Engineering Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3428",
+        "course_name": "Food Analysis Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3429",
+        "course_name": "Food Microbiology-I Lab",
+        "credits": 1.5
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4421",
+        "course_name": "Food Microbiology -II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4422",
+        "course_name": "Food Chemistry I",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4423",
+        "course_name": "Food Preservation",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4424",
+        "course_name": "Food Packing Technology",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4427",
+        "course_name": "Food Microbiology -II Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4428",
+        "course_name": "Food Chemistry -I Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4429",
+        "course_name": "Food Preservation Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4009",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Common Courses",
+        "course_code": "5001",
+        "course_name": "Industrial Management and Safety",
+        "credits": 0.0
+      },
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5421",
+        "course_name": "Unit Operations of Food Industry",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5422",
+        "course_name": "Food Additives",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5427",
+        "course_name": "Unit Operation of Food Industry Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5428",
+        "course_name": "Food Additive Lab",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5423A",
+            "course_name": "Food Chemistry II",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5423B",
+            "course_name": "Spices & Condiments",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5423C",
+            "course_name": "Beverage Processing",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5429",
+            "course_name": "Food Chemistry II Lab",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6427",
+          "course_name": "Fruit &Vegetable Process Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6428",
+          "course_name": "Diary Processing Technology Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6421A",
+              "course_name": "Fruit &Vegetable Processing",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6421B",
+              "course_name": "Diary Processing Technology",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6421C",
+              "course_name": "Bakery and Confectionery",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6422A",
+              "course_name": "Cereals and Legumes",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6422B",
+              "course_name": "Food Laws & Regulation",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6422C",
+              "course_name": "Processing of Meat and Fish",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6422D",
+              "course_name": "Non Thermal Processing Techniques",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6429",
+              "course_name": "Bakery and Confectionary Lab",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6427",
+          "course_name": "Fruit &Vegetable Process Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6428",
+          "course_name": "Diary Processing Technology Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}

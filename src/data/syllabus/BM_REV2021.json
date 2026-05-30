@@ -1,0 +1,462 @@
+{
+  "program_name": "Biomedical Engineering",
+  "program_code": "BM",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1002",
+        "course_name": "Mathematics I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1003",
+        "course_name": "Applied Physics I",
+        "credits": 3.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1004",
+        "course_name": "Applied Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1005",
+        "course_name": "Engineering Graphics",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1007",
+        "course_name": "Applied Chemistry Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1008",
+        "course_name": "Introduction to IT systems Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Science",
+        "course_code": "2002",
+        "course_name": "Mathematics II",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2003",
+        "course_name": "Applied Physics II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2031",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2041",
+        "course_name": "Basic Electronics",
+        "credits": 3.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2006",
+        "course_name": "Applied Physics Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2039",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2049",
+        "course_name": "Electronics Tinkering Workshop",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2009",
+        "course_name": "Engineering Workshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3043",
+        "course_name": "Electronic Circuits",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3044",
+        "course_name": "Digital Electronics",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3047",
+        "course_name": "Electronic Circuits Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3048",
+        "course_name": "Digital Electronics Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3241",
+        "course_name": "Basic Medical Sciences",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3242",
+        "course_name": "Medical Instrumentation",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3243",
+        "course_name": "Electronic Measurements and Instrumentation",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3248",
+        "course_name": "PCB and Prototyping Workshop",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3249",
+        "course_name": "Servicing Fundamentals Lab",
+        "credits": 1.5
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4043",
+        "course_name": "Linear Integrated Circuits",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4041",
+        "course_name": "Microcontroller and Applications",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4241",
+        "course_name": "Therapeutic Equipment",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4242",
+        "course_name": "Electric Circuits & Networks",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4047",
+        "course_name": "Linear Integrated Circuits Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4046",
+        "course_name": "Microcontroller and Applications Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4249",
+        "course_name": "Medical Electronics Lab 1",
+        "credits": 1.5
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4009",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Common Courses",
+        "course_code": "5001",
+        "course_name": "Industrial Management and Safety",
+        "credits": 0.0
+      },
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5241",
+        "course_name": "Medical Imaging Techniques",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5242",
+        "course_name": "Hospital Systems",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5247",
+        "course_name": "Medical Electronics Lab II",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5248",
+        "course_name": "Biomedical Instrumentation Lab I",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5041",
+            "course_name": "Embedded Systems",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5243A",
+            "course_name": "Analytical Instruments",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5243B",
+            "course_name": "Programming in C",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5047",
+            "course_name": "Embedded Systems Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5249",
+            "course_name": "Programming in C Lab",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6248",
+          "course_name": "Biomedical Instrumentation Lab II",
+          "credits": 1.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6048",
+          "course_name": "Computer Hardware and Data Communication Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6131D",
+              "course_name": "Introduction to 5G",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6241A",
+              "course_name": "Advanced Medical Instrumentation and Prosthetics",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6241B",
+              "course_name": "Signals and Systems",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6241C",
+              "course_name": "Bio MEMS",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6242A",
+              "course_name": "Healthcare Informatics",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6242B",
+              "course_name": "Rehabilitation Engineering",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6242C",
+              "course_name": "Biomedical Instrumentation",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6242D",
+              "course_name": "IoT in Healthcare",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6047",
+              "course_name": "Simulation Lab with Numerical software",
+              "credits": 1.5
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6249",
+              "course_name": "Biomedical Equipment Servicing and Maintenance Lab",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6248",
+          "course_name": "Biomedical Instrumentation Lab II",
+          "credits": 1.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6048",
+          "course_name": "Computer Hardware and Data Communication Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}

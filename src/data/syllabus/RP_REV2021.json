@@ -1,0 +1,468 @@
+{
+  "program_name": "Robotic Process Automation",
+  "program_code": "RP",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1002",
+        "course_name": "Mathematics I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1003",
+        "course_name": "Applied Physics I",
+        "credits": 3.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1004",
+        "course_name": "Applied Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1005",
+        "course_name": "Engineering Graphics",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1007",
+        "course_name": "Applied Chemistry Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1008",
+        "course_name": "Introduction to IT systems Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Science",
+        "course_code": "2002",
+        "course_name": "Mathematics II",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2003",
+        "course_name": "Applied Physics II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2031",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2301",
+        "course_name": "Introduction to Computation and Programming",
+        "credits": 3.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2006",
+        "course_name": "Applied Physics Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2039",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2339",
+        "course_name": "Introduction to Computation and Programming Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2009",
+        "course_name": "Engineering Workshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3133",
+        "course_name": "Database Management Systems",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3136",
+        "course_name": "Database Management System lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3301",
+        "course_name": "Problem Solving using Python",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3302",
+        "course_name": "Digital Design & Computer Architecture",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3303",
+        "course_name": "Introduction to RPA",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3304",
+        "course_name": "Introduction to Software Engineering",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3307",
+        "course_name": "Problem Solving using Python Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3308",
+        "course_name": "Digital Design & Computer Architecture Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3309",
+        "course_name": "Introduction to RPA Lab",
+        "credits": 1.5
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4133",
+        "course_name": "Data Structures",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4301",
+        "course_name": "Web Scripting Languages",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4302",
+        "course_name": "Advanced RPA",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4303",
+        "course_name": "Software Testing",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4138",
+        "course_name": "Data Structures Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4308",
+        "course_name": "Web Scripting Language Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4309",
+        "course_name": "Advanced RPA Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4009",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Common Courses",
+        "course_code": "5001",
+        "course_name": "Industrial Management and Safety",
+        "credits": 0.0
+      },
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5301",
+        "course_name": "Introduction to Machine Learning",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5302",
+        "course_name": "Data Mining",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5307",
+        "course_name": "Introduction to Machine Learning Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5308",
+        "course_name": "Data Mining Lab",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5303A",
+            "course_name": "Fundamentals of Digital Marketing",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5303B",
+            "course_name": "Non Relational Database Management System",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5303C",
+            "course_name": "Embedded and IoT System Design",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5309A",
+            "course_name": "Fundamentals of Digital Marketing Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5309B",
+            "course_name": "Non Relational Database Management System Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5309C",
+            "course_name": "Embedded and IoT System Design Lab",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6139C",
+          "course_name": "Software Testing Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6308",
+          "course_name": "RPI Tool Familiarization Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6301A",
+              "course_name": "Cyber Security",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6301B",
+              "course_name": "Cloud Computing Fundamentals",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6301C",
+              "course_name": "Artificial Intelligence",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6302A",
+              "course_name": "Introduction to Data Mining & Data Analytics",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6302B",
+              "course_name": "Introduction to Computing Problems",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6302C",
+              "course_name": "Robotic Process Automation Concepts",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6302D",
+              "course_name": "Introductory Concepts of Digital Marketing",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6309A",
+              "course_name": "Cyber Security Lab",
+              "credits": 1.5
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6309B",
+              "course_name": "Cloud Computing Fundamentals Lab",
+              "credits": 1.5
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6309C",
+              "course_name": "Artificial Intelligence Lab",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6139C",
+          "course_name": "Software Testing Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6308",
+          "course_name": "RPI Tool Familiarization Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}

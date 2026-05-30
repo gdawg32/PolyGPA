@@ -1,0 +1,444 @@
+{
+  "program_name": "Polymer Technology",
+  "program_code": "PL",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1002",
+        "course_name": "Mathematics I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1003",
+        "course_name": "Applied Physics I",
+        "credits": 3.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1004",
+        "course_name": "Applied Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1005",
+        "course_name": "Engineering Graphics",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1007",
+        "course_name": "Applied Chemistry Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1008",
+        "course_name": "Introduction to IT systems Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Science",
+        "course_code": "2002",
+        "course_name": "Mathematics II",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2003",
+        "course_name": "Applied Physics II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2031",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2091",
+        "course_name": "Fundamentals of Polymer science",
+        "credits": 3.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2006",
+        "course_name": "Applied Physics Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2039",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2099",
+        "course_name": "CAD Lab I",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2009",
+        "course_name": "Engineering Workshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3091",
+        "course_name": "Natural Rubber Production",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3092",
+        "course_name": "Polymer Science",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3093",
+        "course_name": "Technology of Elastomers",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3094",
+        "course_name": "Synthetic Rubbers",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3095",
+        "course_name": "Basic Mechanical Engineering",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3096",
+        "course_name": "Polymer Science Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3097",
+        "course_name": "Polymer Analysis Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3098",
+        "course_name": "Physical Testing Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3099",
+        "course_name": "Rubber Technology workshop",
+        "credits": 1.5
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4091",
+        "course_name": "Polymer processing & Machinery",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4092",
+        "course_name": "Latex Technology",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4093",
+        "course_name": "Rubber products",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4094",
+        "course_name": "Plastic Technology",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4097",
+        "course_name": "Ingredients Testing Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4098",
+        "course_name": "Latex Technology Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4099",
+        "course_name": "Rubber products workshop",
+        "credits": 1.5
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4009",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Common Courses",
+        "course_code": "5001",
+        "course_name": "Industrial Management and Safety",
+        "credits": 0.0
+      },
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5091",
+        "course_name": "Tyre Technology",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5092",
+        "course_name": "Quality Assurance &Testing",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5096",
+        "course_name": "Quality Assurance &Testing Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5097",
+        "course_name": "Compound Design workshop",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5093A",
+            "course_name": "Injection Mould Design",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5093B",
+            "course_name": "Speciality Polymers",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5093C",
+            "course_name": "Chemical Engineering",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5098",
+            "course_name": "CAD Lab II.",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6097",
+          "course_name": "Product Development Workshop",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6098",
+          "course_name": "Product Testing Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6091A",
+              "course_name": "Plastic Products",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6091B",
+              "course_name": "Fibres and Composites",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6091C",
+              "course_name": "Polymer Physics",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6092A",
+              "course_name": "Adhesives",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6092B",
+              "course_name": "Product Design and Development",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6092C",
+              "course_name": "Paints & surface coating",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6092D",
+              "course_name": "Process Control & Measuring Devices",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6099",
+              "course_name": "Fibers & Composite workshop",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6097",
+          "course_name": "Product Development Workshop",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6098",
+          "course_name": "Product Testing Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}

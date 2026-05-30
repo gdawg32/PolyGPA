@@ -1,0 +1,307 @@
+{
+  "program_name": "Commercial Practice",
+  "program_code": "CP",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "1141",
+        "course_name": "Financial Accounting I",
+        "credits": 4.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "1142",
+        "course_name": "Fundamentals of Business",
+        "credits": 4.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "1143",
+        "course_name": "Managerial Economics",
+        "credits": 4.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "1144",
+        "course_name": "Shorthand English Theory I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Technology Courses",
+        "course_code": "1149",
+        "course_name": "Word Processing (Open o\ufb03ce writer based) I",
+        "credits": 0.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2143",
+        "course_name": "Hindi",
+        "credits": 3.5
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "2142",
+        "course_name": "Financial Accounting II",
+        "credits": 4.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "2141",
+        "course_name": "Business Statistics",
+        "credits": 3.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "2144",
+        "course_name": "Shorthand English Theory II",
+        "credits": 3.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "2149",
+        "course_name": "E-commerce",
+        "credits": 0.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Technology Courses",
+        "course_code": "2148",
+        "course_name": "Word Processing (Open o\ufb03ce writer based) II",
+        "credits": 4.0
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3141",
+        "course_name": "Financial Accounting III",
+        "credits": 4.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3142",
+        "course_name": "Business Regulatory Framework",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3143",
+        "course_name": "Auditing",
+        "credits": 5.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3146",
+        "course_name": "Shorthand English 60 wpm",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3147",
+        "course_name": "Business Communication and Administration Skills",
+        "credits": 0.0
+      },
+      {
+        "category": "Basic Technology Courses",
+        "course_code": "3148",
+        "course_name": "Typewriting English 30 wpm",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3149",
+        "course_name": "Desktop Publishing",
+        "credits": 2.0
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4141",
+        "course_name": "Financial Accounting IV",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4142",
+        "course_name": "Cost Accounting",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4143",
+        "course_name": "Marketing Management",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4144",
+        "course_name": "Shorthand English 80 wpm",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4147",
+        "course_name": "Data Entry Operations I",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4148",
+        "course_name": "Typewriting English 45 wpm",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4149",
+        "course_name": "Typewriting Malayalam I",
+        "credits": 0.0
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4007",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Common Courses",
+        "course_code": "5001",
+        "course_name": "Industrial Management and Safety",
+        "credits": 0.0
+      },
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5141",
+        "course_name": "Shorthand English (Elaboration) 100 wpm",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5142",
+        "course_name": "Shorthand English (Condensation & Theory) 100 wpm",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5146",
+        "course_name": "Shorthand Malayalam",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5147",
+        "course_name": "Typewriting Malayalam II",
+        "credits": 1.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5149",
+        "course_name": "Data Entry Operations II",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5143A",
+            "course_name": "Financial Market",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5143B",
+            "course_name": "Banking & Insurance",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5143C",
+            "course_name": "Income Tax Law & Practice",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5148A",
+            "course_name": "Computerised Financial Accounting I",
+            "credits": 2.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5148B",
+            "course_name": "Introduction to MS Access",
+            "credits": 2.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5148C",
+            "course_name": "Hindi Word Processing",
+            "credits": 2.0
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [],
+      "internship_pathway": []
+    }
+  }
+}

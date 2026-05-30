@@ -1,0 +1,468 @@
+{
+  "program_name": "Automobile Engineering",
+  "program_code": "AU",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1002",
+        "course_name": "Mathematics I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1003",
+        "course_name": "Applied Physics I",
+        "credits": 3.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1004",
+        "course_name": "Applied Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1005",
+        "course_name": "Engineering Graphics",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1007",
+        "course_name": "Applied Chemistry Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1008",
+        "course_name": "Introduction to IT systems Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Science",
+        "course_code": "2002",
+        "course_name": "Mathematics II",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2003",
+        "course_name": "Applied Physics II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2021",
+        "course_name": "Engineering Mechanics",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2051",
+        "course_name": "Basic Automobile Engineering",
+        "credits": 3.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2006",
+        "course_name": "Applied Physics Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2029",
+        "course_name": "Engineering Mechanics Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2059",
+        "course_name": "Automobile Service Lab 1",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2009",
+        "course_name": "Engineering Workshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3027",
+        "course_name": "Mechanical Workshop III",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3051",
+        "course_name": "Fundamentals of Fluid Mechanics",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3052",
+        "course_name": "Manufacturing Technology for Automobile Components",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3053",
+        "course_name": "Automobile Electrical and Electronics Systems.",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3054",
+        "course_name": "Internal Combustion Engines",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3055",
+        "course_name": "Automobile Engineering Drawing",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3057",
+        "course_name": "Petrol Engine Service Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3058",
+        "course_name": "Automobile Electrical and Electronics Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3059",
+        "course_name": "Fundamentals of Fluid Mechanics Lab",
+        "credits": 0.0
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4051",
+        "course_name": "Heat Power Engineering",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4052",
+        "course_name": "Material Science and Strength of Materials",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4053",
+        "course_name": "Automobile Chassis and Transmission",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4057",
+        "course_name": "Diesel Engine Service Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4058",
+        "course_name": "Heat Power Engineering Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4029",
+        "course_name": "Mechanical Workshop IV",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4059",
+        "course_name": "Transport Management Practices",
+        "credits": 0.0
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4009",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Common Courses",
+        "course_code": "5001",
+        "course_name": "Industrial Management and Safety",
+        "credits": 0.0
+      },
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5051",
+        "course_name": "Design of Automotive Components",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5052",
+        "course_name": "Vehicle Diagnostics and Service",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5057",
+        "course_name": "Vehicle Testing Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5058",
+        "course_name": "Automobile Service Lab II",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5053A",
+            "course_name": "Automotive Power Train Control Systems",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5053B",
+            "course_name": "Farm Machinery and Construction Equipment",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5053C",
+            "course_name": "Two and Three wheeler Technology",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5059A",
+            "course_name": "Automotive Power Train Control Systems Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5059B",
+            "course_name": "Farm Machinery and Construction Equipment Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5059C",
+            "course_name": "Two and Three wheeler Service Lab",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6057",
+          "course_name": "Advanced Vehicle Testing Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6058",
+          "course_name": "Advanced CAD Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6051A",
+              "course_name": "Electric and Hybrid Vehicles",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6051B",
+              "course_name": "Automotive Vehicle and Body Control Systems",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6051C",
+              "course_name": "Vehicle Body Engineering",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6052A",
+              "course_name": "Engineering Projects Management",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6052B",
+              "course_name": "Elementary Automobile Engineering",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6052C",
+              "course_name": "Automotive Safety",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6052D",
+              "course_name": "Automotive Air conditioning System",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6059A",
+              "course_name": "Electric and Hybrid Vehicles Lab",
+              "credits": 1.5
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6059B",
+              "course_name": "Automotive Vehicle and Body Control Systems Lab",
+              "credits": 1.5
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6059C",
+              "course_name": "Vehicle Body Reconditioning Lab",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6057",
+          "course_name": "Advanced Vehicle Testing Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6058",
+          "course_name": "Advanced CAD Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}

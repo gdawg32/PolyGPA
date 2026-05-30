@@ -1,0 +1,444 @@
+{
+  "program_name": "Architecture",
+  "program_code": "AR",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1002",
+        "course_name": "Mathematics I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1003",
+        "course_name": "Applied Physics I",
+        "credits": 3.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1004",
+        "course_name": "Applied Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1005",
+        "course_name": "Engineering Graphics",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1007",
+        "course_name": "Applied Chemistry Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1008",
+        "course_name": "Introduction to IT systems Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Science",
+        "course_code": "2002",
+        "course_name": "Mathematics II",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2003",
+        "course_name": "Applied Physics II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2021",
+        "course_name": "Engineering Mechanics",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2182",
+        "course_name": "Fundamentals of Architecture",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2181",
+        "course_name": "Basic Architectural Drawing",
+        "credits": 0.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2006",
+        "course_name": "Applied Physics Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2029",
+        "course_name": "Engineering Mechanics Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2009",
+        "course_name": "Engineering Workshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3013",
+        "course_name": "Building Construction and Construction Materials",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3014",
+        "course_name": "Theory of Structures",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3181",
+        "course_name": "History of Human settlement",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3182",
+        "course_name": "Climate Responsive Architecture",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3183",
+        "course_name": "Architectural Drawing I",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3184",
+        "course_name": "Working Drawing I",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3187",
+        "course_name": "Model Making Workshop",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3188",
+        "course_name": "Masonry and service Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3189",
+        "course_name": "CAD Lab for Architecture",
+        "credits": 0.0
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4181",
+        "course_name": "History of Architecture",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4182",
+        "course_name": "Surveying for Architecture",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4183",
+        "course_name": "Building Services",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4184",
+        "course_name": "Architectural Appreciation",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4185",
+        "course_name": "Architecture Drawing II",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4188",
+        "course_name": "Surveying Lab for Architecture",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4189",
+        "course_name": "Working Drawing II (CAD)",
+        "credits": 1.5
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4009",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5011",
+        "course_name": "Construction Management and Safety Engineering",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5012",
+        "course_name": "Design of Steel and RCC Structures",
+        "credits": 5.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5181",
+        "course_name": "Town Planning",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5187",
+        "course_name": "Architectural Drawing III",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5188",
+        "course_name": "Working Drawing III (CAD)",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5182A",
+            "course_name": "Vernacular Architecture",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5182B",
+            "course_name": "Green Building and Energy Conservation",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5182C",
+            "course_name": "Applied Ergonomics",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5189",
+            "course_name": "Landscape Architecture",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6187",
+          "course_name": "Interior Design",
+          "credits": 1.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6188",
+          "course_name": "Advanced Computer Applications Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6181A",
+              "course_name": "Disaster Resilient buildings",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6181B",
+              "course_name": "Tendering and Valuation",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6181C",
+              "course_name": "Repairs and Maintenance of Structures",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6182A",
+              "course_name": "Interior Space planning",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6182B",
+              "course_name": "Fundamentals of Landscape Design",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6182C",
+              "course_name": "Traditional Architecture of Kerala",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6182D",
+              "course_name": "Fundamentals of Design",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6189",
+              "course_name": "Estimating and Costing Lab",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6187",
+          "course_name": "Interior Design",
+          "credits": 1.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6188",
+          "course_name": "Advanced Computer Applications Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}

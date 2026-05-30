@@ -1,0 +1,462 @@
+{
+  "program_name": "Computer Application & Business Management",
+  "program_code": "CB",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "1251",
+        "course_name": "Basic Accounting",
+        "credits": 4.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "1252",
+        "course_name": "Business Economics",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "1253",
+        "course_name": "Business Studies",
+        "credits": 4.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "1254",
+        "course_name": "Foundations in Science & Technology",
+        "credits": 0.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "1257",
+        "course_name": "Introduction to Python",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "1258",
+        "course_name": "Computerised Accounting I",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "1259",
+        "course_name": "O\ufb03ce Automation Software Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Foundation Courses",
+        "course_code": "2253",
+        "course_name": "Cost Accounting",
+        "credits": 4.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "2252",
+        "course_name": "Business Mathematics",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "2251",
+        "course_name": "Basic Management Concepts",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "2254",
+        "course_name": "Management Information Systems",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "2255",
+        "course_name": "Organizational Behaviour",
+        "credits": 0.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "2257",
+        "course_name": "Introduction to C Programming",
+        "credits": 0.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "2258",
+        "course_name": "Computerised Accounting II",
+        "credits": 1.5
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "2259",
+        "course_name": "Basics of Computer Hardware & Networking",
+        "credits": 1.0
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Foundation Courses",
+        "course_code": "3251",
+        "course_name": "Computer Applications in Management",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3252",
+        "course_name": "Financial Management",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3253",
+        "course_name": "Marketing Management",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3254",
+        "course_name": "Quantitative Techniques",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3255",
+        "course_name": "Production & Operations Management",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3256",
+        "course_name": "Graphic Designing Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3257",
+        "course_name": "Financial Accounting Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3258",
+        "course_name": "Basic Statistical Analysis Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3259",
+        "course_name": "Marketing Management Lab",
+        "credits": 1.0
+      }
+    ],
+    "4": [
+      {
+        "category": "Foundation Courses",
+        "course_code": "4251",
+        "course_name": "Business Law",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4252",
+        "course_name": "Human Resource Management",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4253",
+        "course_name": "Relational Database Management System",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4254",
+        "course_name": "Advertising Management",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4257",
+        "course_name": "Relational Database Management System Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4258",
+        "course_name": "Advertising Management Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4259",
+        "course_name": "Payroll Management Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4008",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5251",
+        "course_name": "Visual Programming",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5252",
+        "course_name": "E-commerce and Cyber Security",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5253",
+        "course_name": "Supply Chain & Logistics Management",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5257",
+        "course_name": "Visual Programming Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5258",
+        "course_name": "Web Designing Lab I",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5254A",
+            "course_name": "Customer Relationship Management",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5254B",
+            "course_name": "Digital Marketing",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5254C",
+            "course_name": "Banking and Financial System",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5259A",
+            "course_name": "Customer Relationship Management Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5259B",
+            "course_name": "Digital Marketing Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5259C",
+            "course_name": "Banking and Taxation Lab",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6257",
+          "course_name": "Business Communication Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6258",
+          "course_name": "Web Designing Lab II",
+          "credits": 1.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6251A",
+              "course_name": "Retail Business Operations",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6251B",
+              "course_name": "Working Capital Management",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6251C",
+              "course_name": "Business Ethics",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6252A",
+              "course_name": "Fundamentals of Marketing Management",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6252B",
+              "course_name": "Fundamentals of Accounting and Finance",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6252C",
+              "course_name": "Production and Operations Management",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6252D",
+              "course_name": "Information System for Managers",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6259",
+              "course_name": "Professional Skill Development Lab",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6257",
+          "course_name": "Business Communication Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6258",
+          "course_name": "Web Designing Lab II",
+          "credits": 1.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}

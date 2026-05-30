@@ -1,0 +1,222 @@
+{
+  "metadata": {
+    "description": "Exact find-and-replace strings for updating all syllabus JSON files",
+    "task_1": "Semester 3 - Add Internship I after last course",
+    "task_2": "Semester 5 - Add Internship II after Seminar course",
+    "files_to_update": 43,
+    "excluded_files": ["CA_REV2021.json", "EG_REV2021.json"]
+  },
+  "semester_3_replacements": {
+    "AI_REV2021": {
+      "file": "AI_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3389\",\n        \"course_name\": \"Matlab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3389\",\n        \"course_name\": \"Matlab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "AM_REV2021": {
+      "file": "AM_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3349\",\n        \"course_name\": \"Logic System Design Lab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3349\",\n        \"course_name\": \"Logic System Design Lab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "AR_REV2021": {
+      "file": "AR_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3189\",\n        \"course_name\": \"CAD Lab for Architecture\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3189\",\n        \"course_name\": \"CAD Lab for Architecture\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "AU_REV2021": {
+      "file": "AU_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3059\",\n        \"course_name\": \"Fundamentals of Fluid Mechanics Lab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3059\",\n        \"course_name\": \"Fundamentals of Fluid Mechanics Lab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "BM_REV2021": {
+      "file": "BM_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3249\",\n        \"course_name\": \"Servicing Fundamentals Lab\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3249\",\n        \"course_name\": \"Servicing Fundamentals Lab\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "CB_REV2021": {
+      "file": "CB_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3259\",\n        \"course_name\": \"Marketing Management Lab\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3259\",\n        \"course_name\": \"Marketing Management Lab\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "CC_REV2021": {
+      "file": "CC_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3279\",\n        \"course_name\": \"Programming in Python Lab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3279\",\n        \"course_name\": \"Programming in Python Lab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "CE_REV2021": {
+      "file": "CE_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3019\",\n        \"course_name\": \"CAD Lab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3019\",\n        \"course_name\": \"CAD Lab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "CF_REV2021": {
+      "file": "CF_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3138\",\n        \"course_name\": \"Web Technology lab\",\n        \"credits\": 2.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3138\",\n        \"course_name\": \"Web Technology lab\",\n        \"credits\": 2.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "CH_REV2021": {
+      "file": "CH_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3079\",\n        \"course_name\": \"Environmental Engineering Lab I\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3079\",\n        \"course_name\": \"Environmental Engineering Lab I\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "CL_REV2021": {
+      "file": "CL_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3019\",\n        \"course_name\": \"CAD Lab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3019\",\n        \"course_name\": \"CAD Lab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "CM_REV2021": {
+      "file": "CM_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3159\",\n        \"course_name\": \"Application Development Lab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3159\",\n        \"course_name\": \"Application Development Lab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "CN_REV2021": {
+      "file": "CN_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3329\",\n        \"course_name\": \"Logic Design Lab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3329\",\n        \"course_name\": \"Logic Design Lab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "CP_REV2021": {
+      "file": "CP_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3149\",\n        \"course_name\": \"Desktop Publishing\",\n        \"credits\": 2.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3149\",\n        \"course_name\": \"Desktop Publishing\",\n        \"credits\": 2.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "CR_REV2021": {
+      "file": "CR_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3019\",\n        \"course_name\": \"CAD Lab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3019\",\n        \"course_name\": \"CAD Lab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "CS_REV2021": {
+      "file": "CS_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3139\",\n        \"course_name\": \"Computer System Hardware Lab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3139\",\n        \"course_name\": \"Computer System Hardware Lab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "CT_REV2021": {
+      "file": "CT_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3139\",\n        \"course_name\": \"Computer System Hardware Lab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3139\",\n        \"course_name\": \"Computer System Hardware Lab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "CV_REV2021": {
+      "file": "CV_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3359\",\n        \"course_name\": \"Fluid Mechanics Lab\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3359\",\n        \"course_name\": \"Fluid Mechanics Lab\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "EC_REV2021": {
+      "file": "EC_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3049\",\n        \"course_name\": \"Fundamentals of C Programming Lab\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3049\",\n        \"course_name\": \"Fundamentals of C Programming Lab\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "EE_REV2021": {
+      "file": "EE_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3039\",\n        \"course_name\": \"Mechanical Engineering Lab\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3039\",\n        \"course_name\": \"Mechanical Engineering Lab\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "EL_REV2021": {
+      "file": "EL_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3049\",\n        \"course_name\": \"Fundamentals of C Programming Lab\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3049\",\n        \"course_name\": \"Fundamentals of C Programming Lab\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "ET_REV2021": {
+      "file": "ET_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3509\",\n        \"course_name\": \"Basics of C Programming Lab\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3509\",\n        \"course_name\": \"Basics of C Programming Lab\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "EV_REV2021": {
+      "file": "EV_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3039\",\n        \"course_name\": \"Mechanical Engineering Lab\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3039\",\n        \"course_name\": \"Mechanical Engineering Lab\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "FS_REV2021": {
+      "file": "FS_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3429\",\n        \"course_name\": \"Food Microbiology-I Lab\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3429\",\n        \"course_name\": \"Food Microbiology-I Lab\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "FT_REV2021": {
+      "file": "FT_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3479\",\n        \"course_name\": \"Beverage Service & Food Production Practical IV\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3479\",\n        \"course_name\": \"Beverage Service & Food Production Practical IV\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "HM_REV2021": {
+      "file": "HM_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3479\",\n        \"course_name\": \"Beverage Service & Food Production Practical IV\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3479\",\n        \"course_name\": \"Beverage Service & Food Production Practical IV\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "IC_REV2021": {
+      "file": "IC_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3379\",\n        \"course_name\": \"Python Programming Lab\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3379\",\n        \"course_name\": \"Python Programming Lab\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "IE_REV2021": {
+      "file": "IE_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3089\",\n        \"course_name\": \"Product Design & Development Workshop\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3089\",\n        \"course_name\": \"Product Design & Development Workshop\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "IF_REV2021": {
+      "file": "IF_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3269\",\n        \"course_name\": \"Python Desktop Application Development Lab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3269\",\n        \"course_name\": \"Python Desktop Application Development Lab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "MC_REV2021": {
+      "file": "MC_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3049\",\n        \"course_name\": \"Fundamentals of C Programming Lab\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3049\",\n        \"course_name\": \"Fundamentals of C Programming Lab\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "ME_REV2021": {
+      "file": "ME_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3029\",\n        \"course_name\": \"Advanced CADD Lab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3029\",\n        \"course_name\": \"Advanced CADD Lab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "MI_REV2021": {
+      "file": "MI_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3379\",\n        \"course_name\": \"Python Programming Lab\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3379\",\n        \"course_name\": \"Python Programming Lab\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "MT_REV2021": {
+      "file": "MT_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3029\",\n        \"course_name\": \"Advanced CADD Lab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3029\",\n        \"course_name\": \"Advanced CADD Lab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "PL_REV2021": {
+      "file": "PL_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3099\",\n        \"course_name\": \"Rubber Technology workshop\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3099\",\n        \"course_name\": \"Rubber Technology workshop\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "PT_REV2021": {
+      "file": "PT_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3109\",\n        \"course_name\": \"Basic Screen Printing Lab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3109\",\n        \"course_name\": \"Basic Screen Printing Lab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "RA_REV2021": {
+      "file": "RA_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3339\",\n        \"course_name\": \"Robotic Case Studies\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3339\",\n        \"course_name\": \"Robotic Case Studies\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "RE_REV2021": {
+      "file": "RE_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3039\",\n        \"course_name\": \"Mechanical Engineering Lab\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3039\",\n        \"course_name\": \"Mechanical Engineering Lab\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "RP_REV2021": {
+      "file": "RP_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3309\",\n        \"course_name\": \"Introduction to RPA Lab\",\n        \"credits\": 1.5\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3309\",\n        \"course_name\": \"Introduction to RPA Lab\",\n        \"credits\": 1.5\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "TD_REV2021": {
+      "file": "TD_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3119\",\n        \"course_name\": \"3D Modelling Lab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3119\",\n        \"course_name\": \"3D Modelling Lab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "TT_REV2021": {
+      "file": "TT_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3069\",\n        \"course_name\": \"Woven Design Lab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3069\",\n        \"course_name\": \"Woven Design Lab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    },
+    "WP_REV2021": {
+      "file": "WP_REV2021.json",
+      "old_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3129\",\n        \"course_name\": \"Introduction to CAD Lab\",\n        \"credits\": 0.0\n      }\n    ]",
+      "new_string": "      {\n        \"category\": \"Programme core course\",\n        \"course_code\": \"3129\",\n        \"course_name\": \"Introduction to CAD Lab\",\n        \"credits\": 0.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"3010\",\n        \"course_name\": \"Internship I\",\n        \"credits\": 0.0\n      }\n    ]"
+    }
+  },
+  "semester_5_replacement": {
+    "note": "This replacement is IDENTICAL for ALL 43 files",
+    "file_pattern": "All files (*.json)",
+    "old_string": "      {\n        \"category\": \"Seminar\",\n        \"course_code\": \"5008\",\n        \"course_name\": \"Seminar\",\n        \"credits\": 1.0\n      },",
+    "new_string": "      {\n        \"category\": \"Seminar\",\n        \"course_code\": \"5008\",\n        \"course_name\": \"Seminar\",\n        \"credits\": 1.0\n      },\n      {\n        \"category\": \"Internship\",\n        \"course_code\": \"5011\",\n        \"course_name\": \"Internship II\",\n        \"credits\": 0.0\n      },"
+  }
+}

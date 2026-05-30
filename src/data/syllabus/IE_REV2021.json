@@ -1,0 +1,456 @@
+{
+  "program_name": "Instrumentation Engineering",
+  "program_code": "IE",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1002",
+        "course_name": "Mathematics I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1003",
+        "course_name": "Applied Physics I",
+        "credits": 3.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1004",
+        "course_name": "Applied Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1005",
+        "course_name": "Engineering Graphics",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1007",
+        "course_name": "Applied Chemistry Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1008",
+        "course_name": "Introduction to IT systems Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Science",
+        "course_code": "2002",
+        "course_name": "Mathematics II",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2003",
+        "course_name": "Applied Physics II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2031",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2081",
+        "course_name": "Electronic Instrumentation",
+        "credits": 3.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2006",
+        "course_name": "Applied Physics Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2039",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2089",
+        "course_name": "Electronic Instrumentation Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2009",
+        "course_name": "Engineering Workshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3081",
+        "course_name": "Digital Circuits and Systems",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3082",
+        "course_name": "Sensors and Transducers",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3083",
+        "course_name": "Analog Circuits for Instrumentation",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3084",
+        "course_name": "Control Engineering",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3085",
+        "course_name": "Digital Circuits and Systems Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3086",
+        "course_name": "Sensors and Transducers Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3087",
+        "course_name": "Analog Circuits Lab for Instrumentation",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3088",
+        "course_name": "Maintenance & Calibration Workshop I",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3089",
+        "course_name": "Product Design & Development Workshop",
+        "credits": 0.0
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4081",
+        "course_name": "Process Variables Measurement",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4082",
+        "course_name": "Microcontroller Programming and Applications",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4083",
+        "course_name": "Process Control Instrumentation",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4084",
+        "course_name": "Analytical & Biomedical Instruments",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4087",
+        "course_name": "Process Control Instrumentation Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4088",
+        "course_name": "Microcontroller and Interfacing Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4089",
+        "course_name": "Maintenance & Calibration Workshop II",
+        "credits": 1.5
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4009",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Common Courses",
+        "course_code": "5001",
+        "course_name": "Industrial Management and Safety",
+        "credits": 0.0
+      },
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5081",
+        "course_name": "Industrial Instrumentation",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5082",
+        "course_name": "Industrial Automation and Control",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5087",
+        "course_name": "Industrial Instruments Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5088",
+        "course_name": "Maintenance & Calibration Workshop III",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5083A",
+            "course_name": "Industrial Electronics & Drives",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5083B",
+            "course_name": "Laser and Optical Instrumentation",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5083C",
+            "course_name": "Robotics and Control",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5089A",
+            "course_name": "Industrial Electronics & Drives Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5089B",
+            "course_name": "Optical Instruments Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5089C",
+            "course_name": "Robotics & Automation Lab",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6087",
+          "course_name": "Automation Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6088",
+          "course_name": "Analytical & Biomedical Instrumentation Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6081A",
+              "course_name": "Advanced Biomedical Instrumentation",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6081B",
+              "course_name": "Power plant Instruments",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6081C",
+              "course_name": "Aircraft Instruments",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6082A",
+              "course_name": "Industrial IoT",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6082B",
+              "course_name": "Environmental Instrumentation",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6082C",
+              "course_name": "MEMS & Nanosensors",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6082D",
+              "course_name": "Mechatronics and Control",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6089",
+              "course_name": "Virtual Instrumentation Lab",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6087",
+          "course_name": "Automation Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6088",
+          "course_name": "Analytical & Biomedical Instrumentation Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}

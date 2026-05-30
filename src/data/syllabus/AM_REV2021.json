@@ -1,0 +1,468 @@
+{
+  "program_name": "Artificial Intelligence & Machine Learning",
+  "program_code": "AM",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1002",
+        "course_name": "Mathematics I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1003",
+        "course_name": "Applied Physics I",
+        "credits": 3.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1004",
+        "course_name": "Applied Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1005",
+        "course_name": "Engineering Graphics",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1007",
+        "course_name": "Applied Chemistry Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1008",
+        "course_name": "Introduction to IT systems Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Science",
+        "course_code": "2002",
+        "course_name": "Mathematics II",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2003",
+        "course_name": "Applied Physics II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2031",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2131",
+        "course_name": "Problem Solving and Programming",
+        "credits": 3.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2006",
+        "course_name": "Applied Physics Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2039",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2139",
+        "course_name": "Problem Solving and Programming Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2009",
+        "course_name": "Engineering Workshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3341",
+        "course_name": "Discrete Mathematics",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3342",
+        "course_name": "Logic System Design & Computer Organization",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3343",
+        "course_name": "Data Structures",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3344",
+        "course_name": "Artificial Intelligence",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3345",
+        "course_name": "Database Systems Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3346",
+        "course_name": "Data Structures Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3347",
+        "course_name": "Python Programming Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3348",
+        "course_name": "Artificial Intelligence Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3349",
+        "course_name": "Logic System Design Lab",
+        "credits": 0.0
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4348",
+        "course_name": "Object Oriented Programming in Java Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4349",
+        "course_name": "Web Application Development using Python Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4341",
+        "course_name": "Mathematics for ML",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4342",
+        "course_name": "Machine Learning & Neural Networks",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4343",
+        "course_name": "Object Oriented Programming Concepts using Java",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4346",
+        "course_name": "Computer Hardware & Networking Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4347",
+        "course_name": "Machine Learning Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4006",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Common Courses",
+        "course_code": "5002",
+        "course_name": "Project Management and Software Engineering",
+        "credits": 0.0
+      },
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5341",
+        "course_name": "Big Data Analytics",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5342",
+        "course_name": "Soft Computing",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5347",
+        "course_name": "Soft Computing Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5348",
+        "course_name": "Big Data Analytics Lab",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5133A",
+            "course_name": "Virtualisation Technology and Cloud Computing",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5343A",
+            "course_name": "Natural Language Processing",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5343B",
+            "course_name": "Fundamentals of Internet of Things",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5139A",
+            "course_name": "Virtualisation Technology and cloud computing Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5349A",
+            "course_name": "Natural Language Processing Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5349B",
+            "course_name": "Fundamentals of Internet of Things Lab",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6138",
+          "course_name": "Smart Device Programming Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6348",
+          "course_name": "R Programming Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6341A",
+              "course_name": "Deep Learning",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6341B",
+              "course_name": "Robotic Process Automation",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6341C",
+              "course_name": "Computer Vision and Image Processing",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6322B",
+              "course_name": "Fundamentals of Python",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6342A",
+              "course_name": "Introduction to Artificial Intelligence and Machine Learning",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6342B",
+              "course_name": "Fundamentals of Soft Computing",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6342C",
+              "course_name": "Big Data Concepts",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6349A",
+              "course_name": "Deep Learning Lab",
+              "credits": 1.5
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6349B",
+              "course_name": "Robotic Process Automation Lab",
+              "credits": 1.5
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6349C",
+              "course_name": "Computer Vision and Image Processing Lab",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6138",
+          "course_name": "Smart Device Programming Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6348",
+          "course_name": "R Programming Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,474 @@
+{
+  "program_name": "Electronics and Communication",
+  "program_code": "EC",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1002",
+        "course_name": "Mathematics I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1003",
+        "course_name": "Applied Physics I",
+        "credits": 3.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1004",
+        "course_name": "Applied Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1005",
+        "course_name": "Engineering Graphics",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1007",
+        "course_name": "Applied Chemistry Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1008",
+        "course_name": "Introduction to IT systems Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Science",
+        "course_code": "2002",
+        "course_name": "Mathematics II",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2003",
+        "course_name": "Applied Physics II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2031",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2041",
+        "course_name": "Basic Electronics",
+        "credits": 3.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2006",
+        "course_name": "Applied Physics Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2039",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2049",
+        "course_name": "Electronics Tinkering Workshop",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2009",
+        "course_name": "Engineering Workshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3041",
+        "course_name": "Electric Circuits & Networks",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3042",
+        "course_name": "Principles of Electronic Communication",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3043",
+        "course_name": "Electronic Circuits",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3044",
+        "course_name": "Digital Electronics",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3045",
+        "course_name": "Fundamentals of C Programming",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3046",
+        "course_name": "Principles of Electronic Communication Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3047",
+        "course_name": "Electronic Circuits Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3048",
+        "course_name": "Digital Electronics Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3049",
+        "course_name": "Fundamentals of C Programming Lab",
+        "credits": 1.5
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4041",
+        "course_name": "Microcontroller and Applications",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4042",
+        "course_name": "Electronic Measurements and Instrumentation",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4043",
+        "course_name": "Linear Integrated Circuits",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4046",
+        "course_name": "Microcontroller and Applications Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4047",
+        "course_name": "Linear Integrated Circuits Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4048",
+        "course_name": "PCB and Prototyping Workshop",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4049",
+        "course_name": "Python Programming Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4009",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Common Courses",
+        "course_code": "5001",
+        "course_name": "Industrial Management and Safety",
+        "credits": 0.0
+      },
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5043D",
+        "course_name": "Digital Communication",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5049B",
+        "course_name": "Digital Communication Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5201",
+        "course_name": "Signals and Systems",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5209",
+        "course_name": "Verilog HDL & PLD Lab",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5042",
+            "course_name": "Industrial Automation",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5043A",
+            "course_name": "Optical Communication and Networking",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5043B",
+            "course_name": "Microwave Devices and Radar",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5043E",
+            "course_name": "Telecommunication Networks",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5202",
+            "course_name": "Mobile and Wireless Communication",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5048",
+            "course_name": "Industrial Automation Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5049A",
+            "course_name": "Microwave Engineering Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5049C",
+            "course_name": "Telecommunication Networks Lab",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6047",
+          "course_name": "Simulation Lab with Numerical software",
+          "credits": 1.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6048",
+          "course_name": "Computer Hardware and Data Communication Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6041A",
+              "course_name": "Medical Electronics",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6201A",
+              "course_name": "Antenna and Wave Propagation",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6201B",
+              "course_name": "Embedded Systems",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6042A",
+              "course_name": "Concepts of IoT",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6042B",
+              "course_name": "Contemporary Electronics",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6042C",
+              "course_name": "Introduction to Hybrid and Electric Vehicles",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6042D",
+              "course_name": "Introduction to Multimedia",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6049A",
+              "course_name": "Medical Electronics Lab",
+              "credits": 1.5
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6209A",
+              "course_name": "Embedded Systems Lab",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6047",
+          "course_name": "Simulation Lab with Numerical software",
+          "credits": 1.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6048",
+          "course_name": "Computer Hardware and Data Communication Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}

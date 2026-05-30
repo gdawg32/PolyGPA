@@ -1,0 +1,474 @@
+{
+  "program_name": "Renewable Energy",
+  "program_code": "RE",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1002",
+        "course_name": "Mathematics I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1003",
+        "course_name": "Applied Physics I",
+        "credits": 3.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1004",
+        "course_name": "Applied Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1005",
+        "course_name": "Engineering Graphics",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1007",
+        "course_name": "Applied Chemistry Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1008",
+        "course_name": "Introduction to IT systems Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Science",
+        "course_code": "2002",
+        "course_name": "Mathematics II",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2003",
+        "course_name": "Applied Physics II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2031",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2291",
+        "course_name": "Basic Electrical Engineering & Renewable Technology",
+        "credits": 3.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2006",
+        "course_name": "Applied Physics Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2039",
+        "course_name": "Fundamentals of Electrical & Electronics Engineering Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2038",
+        "course_name": "Engineering Graphics using CAD software",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2009",
+        "course_name": "Engineering Workshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3033",
+        "course_name": "Fundamentals of Electric Circuits",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3035",
+        "course_name": "Mechanical Engineering",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3039",
+        "course_name": "Mechanical Engineering Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3291",
+        "course_name": "Analog & Optoelectronic Circuits",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3292",
+        "course_name": "Electrical & Renewable Energy Measuring Systems",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3293",
+        "course_name": "Renewable Energy Engineering I",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3297",
+        "course_name": "Analog & Optoelectronics Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3298",
+        "course_name": "Electrical & Renewable Measurements Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3299",
+        "course_name": "Basic Renewable Wokshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4291",
+        "course_name": "Electrical System Design & Estimation",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4292",
+        "course_name": "DC Machines & Transformers",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4293",
+        "course_name": "Renewable Energy Engineering II",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4299",
+        "course_name": "Energy Management & Audit",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4296",
+        "course_name": "Solar and Household Appliances Maintenance Workshop",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4297",
+        "course_name": "Electrical Machines Lab I",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4298",
+        "course_name": "Renewable Energy Technology Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4009",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Common Courses",
+        "course_code": "5001",
+        "course_name": "Industrial Management and Safety",
+        "credits": 0.0
+      },
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5291",
+        "course_name": "Induction & Synchronous Machines",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5292",
+        "course_name": "Fundamentals of Power Electronics",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5297",
+        "course_name": "Electrical Machines Lab II",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5298",
+        "course_name": "Power Electronics Lab",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5293A",
+            "course_name": "Control Systems",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5293B",
+            "course_name": "Electric Power Generation & Transmission",
+            "credits": 4.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5293C",
+            "course_name": "Digital Electronics & Microprocessor",
+            "credits": 4.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5299A",
+            "course_name": "Control Systems Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5299B",
+            "course_name": "Power Systems Lab",
+            "credits": 1.5
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5299C",
+            "course_name": "Digital Electronics Lab",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6037",
+          "course_name": "Electrical Computer Aided Drafting Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6298",
+          "course_name": "Simulation Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6031C",
+              "course_name": "Microcontroller & PLC",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6031D",
+              "course_name": "Electric Vehicles",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6291A",
+              "course_name": "Distributed Generation",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6291B",
+              "course_name": "Electric Power Distribution & Protection",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6292A",
+              "course_name": "Conventional & Non Conventional Energy Sources",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6292B",
+              "course_name": "Electrical Energy Conservation",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6292C",
+              "course_name": "Sustainable Engineering",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6292D",
+              "course_name": "Hybrid Electric Vehicles",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6299A",
+              "course_name": "Power Quality Lab",
+              "credits": 1.5
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6299B",
+              "course_name": "Microprocessor Lab",
+              "credits": 1.5
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6299C",
+              "course_name": "Industrial Automation Lab",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6037",
+          "course_name": "Electrical Computer Aided Drafting Lab",
+          "credits": 1.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6298",
+          "course_name": "Simulation Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}

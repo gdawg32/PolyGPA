@@ -1,0 +1,444 @@
+{
+  "program_name": "Civil Engineering",
+  "program_code": "CE",
+  "scheme": "REV2021",
+  "semesters": {
+    "1": [
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1001",
+        "course_name": "Communication Skills in English",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1002",
+        "course_name": "Mathematics I",
+        "credits": 5.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1003",
+        "course_name": "Applied Physics I",
+        "credits": 3.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1004",
+        "course_name": "Applied Chemistry",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1005",
+        "course_name": "Engineering Graphics",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "1007",
+        "course_name": "Applied Chemistry Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "1008",
+        "course_name": "Introduction to IT systems Lab",
+        "credits": 2.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "1009",
+        "course_name": "Sports and Yoga",
+        "credits": 1.0
+      }
+    ],
+    "2": [
+      {
+        "category": "Basic Science",
+        "course_code": "2002",
+        "course_name": "Mathematics II",
+        "credits": 4.0
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2003",
+        "course_name": "Applied Physics II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "2001",
+        "course_name": "Environmental Science",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2021",
+        "course_name": "Engineering Mechanics",
+        "credits": 3.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2011",
+        "course_name": "Basic Surveying",
+        "credits": 3.0
+      },
+      {
+        "category": "Humanities & Social Sciences",
+        "course_code": "2008",
+        "course_name": "Communication Skills in English Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Basic Science",
+        "course_code": "2006",
+        "course_name": "Applied Physics Lab",
+        "credits": 1.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2029",
+        "course_name": "Engineering Mechanics Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2019",
+        "course_name": "Basic surveying Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Engineering Science",
+        "course_code": "2009",
+        "course_name": "Engineering Workshop Practice",
+        "credits": 1.5
+      }
+    ],
+    "3": [
+      {
+        "category": "Common Courses",
+        "course_code": "3009",
+        "course_name": "Internship I",
+        "credits": 2.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3011",
+        "course_name": "Advanced Surveying",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3012",
+        "course_name": "Concrete Technology",
+        "credits": 3.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3013",
+        "course_name": "Building Construction and Construction Materials",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3014",
+        "course_name": "Theory of Structures",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3015",
+        "course_name": "Concrete Technology Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3016",
+        "course_name": "Surveying Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3017",
+        "course_name": "Construction Materials Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3018",
+        "course_name": "Building Drawing and Estimation Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "3019",
+        "course_name": "CAD Lab",
+        "credits": 0.0
+      }
+    ],
+    "4": [
+      {
+        "category": "Programme core course",
+        "course_code": "4011",
+        "course_name": "Geotechnical Engineering",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4012",
+        "course_name": "Hydraulics and Irrigation Engineering",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4013",
+        "course_name": "Estimating & Costing",
+        "credits": 4.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "4001",
+        "course_name": "Community Skills in Indian knowledge system",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4016",
+        "course_name": "Advanced Surveying Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4017",
+        "course_name": "Hydraulics and Irrigation Engineering Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4018",
+        "course_name": "Estimating and Costing Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "4019",
+        "course_name": "Geotechnical Engineering Lab",
+        "credits": 0.0
+      },
+      {
+        "category": "Minor project",
+        "course_code": "4009",
+        "course_name": "Minor Project",
+        "credits": 2.0
+      }
+    ],
+    "5": [
+      {
+        "category": "Seminar",
+        "course_code": "5008",
+        "course_name": "Seminar",
+        "credits": 1.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5009",
+        "course_name": "Internship II",
+        "credits": 3.0
+      },
+      {
+        "category": "Common Courses",
+        "course_code": "5011",
+        "course_name": "Construction Management and Safety Engineering",
+        "credits": 0.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5012",
+        "course_name": "Design of Steel and RCC Structures",
+        "credits": 5.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5013",
+        "course_name": "Transportation Engineering",
+        "credits": 4.0
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5017",
+        "course_name": "Transportation Engineering Lab",
+        "credits": 1.5
+      },
+      {
+        "category": "Programme core course",
+        "course_code": "5018",
+        "course_name": "Structural Engineering Drawing Lab",
+        "credits": 1.5
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5014A",
+            "course_name": "Habitat Technology",
+            "credits": 3.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5014B",
+            "course_name": "Ground Improvement Techniques",
+            "credits": 3.0
+          },
+          {
+            "category": "Program Elective course",
+            "course_code": "5014C",
+            "course_name": "Precast and Prestressed Concrete",
+            "credits": 3.0
+          }
+        ]
+      },
+      {
+        "type": "elective_group",
+        "courses": [
+          {
+            "category": "Program Elective course",
+            "course_code": "5019",
+            "course_name": "Advanced CAD Lab",
+            "credits": 1.5
+          }
+        ]
+      }
+    ],
+    "6": {
+      "normal_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6017",
+          "course_name": "Computer Application Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6018",
+          "course_name": "Material Testing Lab (CE)",
+          "credits": 1.5
+        },
+        {
+          "category": "Major Project",
+          "course_code": "6009",
+          "course_name": "Major Project",
+          "credits": 4.0
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6011A",
+              "course_name": "Public Health Engineering",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6011B",
+              "course_name": "Building Maintenance and Services",
+              "credits": 4.0
+            },
+            {
+              "category": "Program Elective course",
+              "course_code": "6011C",
+              "course_name": "Pavement Design and Maintenance",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Open Elective course",
+              "course_code": "6012A",
+              "course_name": "Renewable Energy and Environment",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6012B",
+              "course_name": "Sustainable Development",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6012C",
+              "course_name": "Disaster Management (CE)",
+              "credits": 4.0
+            },
+            {
+              "category": "Open Elective course",
+              "course_code": "6012D",
+              "course_name": "Rural Technology",
+              "credits": 4.0
+            }
+          ]
+        },
+        {
+          "type": "elective_group",
+          "courses": [
+            {
+              "category": "Program Elective course",
+              "course_code": "6019",
+              "course_name": "Public Health Engineering Lab",
+              "credits": 1.5
+            }
+          ]
+        }
+      ],
+      "internship_pathway": [
+        {
+          "category": "Humanities & Social Sciences",
+          "course_code": "6001",
+          "course_name": "Entrepreneurship and Startup",
+          "credits": 4.0
+        },
+        {
+          "category": "Common Courses",
+          "course_code": "6002",
+          "course_name": "Indian Constitution",
+          "credits": 0.0
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6017",
+          "course_name": "Computer Application Lab",
+          "credits": 2.5
+        },
+        {
+          "category": "Programme core course",
+          "course_code": "6018",
+          "course_name": "Material Testing Lab (CE)",
+          "credits": 1.5
+        },
+        {
+          "category": "Internship",
+          "course_code": "6007",
+          "course_name": "Internship",
+          "credits": 13.5
+        }
+      ]
+    }
+  }
+}
