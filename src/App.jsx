@@ -6,6 +6,8 @@ import BranchSelector from "./components/BranchSelector";
 import About from "./components/About";
 import CalculatorPage from "./pages/CalculatorPage";
 import CGPAPage from "./pages/CGPAPage";
+import FAQPage from "./components/FAQPage";
+import NotFound from "./pages/NotFound";
 
 function Background() {
   return (
@@ -72,6 +74,8 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/calculator" element={<CalculatorPage />} />
           <Route path="/cgpa" element={<CGPAPage />} />
+          <Route path="/faq" element={<FAQPage />} />
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </BrowserRouter>

@@ -230,7 +230,7 @@ export default function Hero() {
                           Computer Engineering
                         </p>
                         <p className="text-[14px] font-semibold text-gray-800 mt-0.5 tracking-tight">
-                          Semester 4
+                          S4
                         </p>
                       </div>
                       <span className="
@@ -262,10 +262,10 @@ export default function Hero() {
                   {/* Subject rows */}
                   <div className="flex-1 px-5">
                     {[
-                      { name: "Mathematics IV",    grade: "O",  pts: 10 },
-                      { name: "OOP with Python",   grade: "A+", pts:  9 },
-                      { name: "Data Structures",   grade: "A+", pts:  9 },
-                      { name: "Comp. Networks",    grade: "A",  pts:  8 },
+                      { name: "Minor Project",    grade: "S",  pts: 10 },
+                      { name: "OOP with Python",   grade: "A", pts:  9 },
+                      { name: "Data Structures",   grade: "A", pts:  9 },
+                      { name: "Comp. Networks",    grade: "B",  pts:  8 },
                     ].map(({ name, grade, pts }, i) => (
                       <motion.div
                         key={name}

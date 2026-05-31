@@ -7,7 +7,7 @@ const navItems = [
   { label: "Home",             path: "/"        },
   { label: "About",            path: "/about"   },
   { label: "CGPA Calculation", path: "/cgpa"    },
-  { label: "FAQ",              path: "/#faq"    },
+  { label: "FAQ",              path: "/faq"    },
 ];
 
 export default function Navbar() {
